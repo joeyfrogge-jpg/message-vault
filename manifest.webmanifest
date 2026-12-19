@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Message Vault",
+  "short_name": "Message Vault",
+  "description": "A private local-first message transcript viewer and exporter.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080e19",
+  "theme_color": "#0b1220",
+  "orientation": "portrait",
+  "icons": []
+}
